@@ -1,6 +1,20 @@
-# Claude Code: track ONLY skills (use * not / so negation works)
+# Claude Code: ignore everything, then re-include the shared config its docs say to commit (use * not / so negation works)
 .claude/*
+!.claude/settings.json
+!.claude/CLAUDE.md
 !.claude/skills/
+!.claude/commands/
+!.claude/agents/
+!.claude/rules/
+!.claude/hooks/
+!.claude/output-styles/
+
+# Claude Code: personal and runtime files (also ignored machine-wide; kept here for clones elsewhere)
+.claude/settings.local.json
+.claude/worktrees/
+.claude/agent-memory-local/
+.claude/scheduled_tasks.*
+CLAUDE.local.md
 
 node_modules/
 dist/
